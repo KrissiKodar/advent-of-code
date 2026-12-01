@@ -2,7 +2,7 @@
 
 ## Layout
 
-```
+```shell
 aoc/                 shared helpers (importable from any solution)
   utils.py           lines(), ints(), run()
 <year>/dayNN/
