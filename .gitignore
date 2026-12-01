@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Advent of Code puzzle inputs should not be committed
+# (https://adventofcode.com/about#faq_copying)
+input.txt
+.aoc_session
